@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="nav">
+        <div id="logo">Currency Converter</div>
+        <ul>
+            <li><a href="http://home">Home</a></li>
+            <li><a href="http://about">About Us</a></li>
+            <li><a href="http://contact">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <div id="converter">
+            <div id="from">
+                <div class="input">  
+                    <label for="fromcur">From</label>
+                    <input type="number" name="from" id="fromcur" placeholder="Enter...">
+                </div>
+                <select id="fromCurrency">
+                </select>
+            </div>
+            <button id="swap">Swap</button>
+            <div id="to">
+                <div class="input">  
+                    <label for="tocur">To</label>
+                    <input type="number" name="to" id="tocur" readonly>
+                </div>
+                <select id="toCurrency">
+                </select>
+            </div>
+            <button id="convert">Convert</button>
+        </div>
+    </div>
+    <footer>
+        Copyright @ All Rights Reserved
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
